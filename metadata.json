@@ -1,0 +1,8 @@
+{
+  "name": "DIU Student Portal",
+  "description": "A static recreation of the Daffodil International University student portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
